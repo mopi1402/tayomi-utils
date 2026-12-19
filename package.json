@@ -58,7 +58,10 @@
     "build": "rm -rf dist && tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "lint": "eslint \"src/**/*.ts\" --max-warnings 0"
+    "lint": "eslint \"src/**/*.ts\" --max-warnings 0",
+    "verify": "pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "prepublishOnly": "pnpm verify",
+    "release": "pnpm publish --access public && git push origin main --follow-tags"
   },
   "devDependencies": {
     "@types/node": "^25.6.0",
