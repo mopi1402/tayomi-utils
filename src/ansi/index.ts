@@ -1,1 +1,1 @@
-export { sgr, RESET, BOLD, DIM } from './sgr.js';
+export { sgr, RESET, BOLD, DIM, ANSI_RE } from './sgr.js';

@@ -37,4 +37,5 @@ A domain is born with its first function, never empty. Current domains:
 | --- | --- |
 | `process` | `isDirectExecution` (the entrypoint guard: real paths on both sides) |
 | `io` | `readStdin`, `readStdinSync`, `parseStdin` (the stdin kit: TTY guard, joined-buffer decode, EAGAIN-as-not-yet); `stringField` (the payload interrogation every hook edge retypes) |
-| `ansi` | `sgr`, `RESET`, `BOLD`, `DIM` (one-line notice styling; anything richer is @tayomi/cc-views) |
+| `ansi` | `sgr`, `RESET`, `BOLD`, `DIM` (one-line notice styling; anything richer is @tayomi/cc-views); `ANSI_RE` (the sequence every measure strips) |
+| `terminal` | `displayWidth`, `clusterWidth`, `clusterMap` (printed columns, which `.length` is not: wide glyphs, joined emoji, combining marks) |

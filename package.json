@@ -24,6 +24,10 @@
     "./ansi": {
       "types": "./src/ansi/index.ts",
       "default": "./src/ansi/index.ts"
+    },
+    "./terminal": {
+      "types": "./src/terminal/index.ts",
+      "default": "./src/terminal/index.ts"
     }
   },
   "publishConfig": {
@@ -43,6 +47,10 @@
       "./ansi": {
         "types": "./dist/ansi/index.d.ts",
         "default": "./dist/ansi/index.js"
+      },
+      "./terminal": {
+        "types": "./dist/terminal/index.d.ts",
+        "default": "./dist/terminal/index.js"
       }
     }
   },
